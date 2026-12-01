@@ -7,7 +7,7 @@
       "role": "Software Engineer",
       "about": {
         "title": "About Me",
-        "description": "I'm a software engineer focused on turning ideas into high-performance systems. I work with full-stack development utilizing TypeScript, React, Svelte, Vue, Node.js, and Bun. Experience in creating dynamic applications that require real-time communication, lightweight architectures, and end-to-end value delivery."
+        "description": "I'm a software engineer focused on turning ideas into high-performance systems. I work with full-stack development utilizing Golang, TypeScript, React, Svelte, Vue, Node.js, and Bun. Experience in creating dynamic applications that require real-time communication, lightweight architectures, and end-to-end value delivery."
       }
     },
     "projects": {
@@ -31,6 +31,6 @@
   },
   "metadata": {
     "title": "Levi Santos Pires — Software Engineer",
-    "description": "Software engineer specializing in React Native, React, Vue, TypeScript, Node.js, and Bun."
+    "description": "Software engineer specializing in Golang, React Native, React, Vue, TypeScript, Node.js, and Bun."
   }
 }

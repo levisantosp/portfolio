@@ -19,7 +19,7 @@
       'Tailwind CSS'
     ],
     back: [
-      'JavaScript',
+      'Golang',
       'TypeScript',
       'Bun',
       'Node.js',
